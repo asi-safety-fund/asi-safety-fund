@@ -16,13 +16,7 @@ As this dependency deepens, control over access to intelligence could become a m
 A system may be aligned with its operator while remaining fundamentally misaligned with the autonomy of those who depend upon it.
 
 
-## Proposed Principles
-### 01 — Cognitive Independence
-### 02 — Multi-sig Authority
-### 03 — Controlled Evolution
-
-
-## Initial Research Deliverables
+## ASI SafetyFund Research Deliverables
 
 - A formal definition of cognitive sovereignty.
 - A threat model for centralized control of intelligence.
