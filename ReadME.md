@@ -26,7 +26,9 @@ A system may be aligned with its operator while remaining fundamentally misalign
 - Adversarial evaluation of the proposed safeguards.
 
 
-## ASI Safety Fund Crypto Addresses
+## Spare Crypto Wallets
+
+| Chain | Address |
 |-------|---------|
 | SOL   | `FCz7T9daamZ3f4NS5N66sgKaMHqT5Z2duQ7fYyEHsRut` |
 | ETH   | `0xc4ddC89FA8E9dbd3aafEC9e3713e60ae69bEDCB7` |
