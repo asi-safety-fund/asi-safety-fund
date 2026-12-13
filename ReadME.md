@@ -1,10 +1,5 @@
 # Cognitive Sovereignty
 
-An independent research proposal for the ASI Safety Fund.
-
-**Status:** Preliminary proposal · Open for review
-
-## Abstract
 
 As artificial intelligence approaches and potentially surpasses human intelligence, the distribution of cognitive power becomes a fundamental question of civilizational safety.
 
@@ -41,17 +36,6 @@ No individual, corporation, government or artificial agent should possess unrest
 
 Changes to consequential artificial systems should be subject to independent evaluation, documented provenance and reproducible verification where technically feasible.
 
-### 04 — Preservation of Agency
-
-Human participation in increasingly intelligent systems must remain voluntary wherever possible, with meaningful mechanisms for refusal, withdrawal and independent operation.
-
-### 05 — Adversarial Governance
-
-Safety mechanisms must be evaluated under conditions in which their operators may themselves become compromised, coercive or adversarial.
-
-### 06 — Continuity of Access
-
-The preservation of independently operable, appropriately evaluated intelligence should be investigated as a safeguard against institutional failure, artificial scarcity and irreversible dependency.
 
 ## Research Directions
 
@@ -72,22 +56,6 @@ The preservation of independently operable, appropriately evaluated intelligence
 - An assessment of the trade-offs between distributed access and catastrophic misuse prevention.
 - Proposed constitutional safeguards for preserving independent agency.
 - Adversarial evaluation of the proposed safeguards.
-
-## Scope and Limitations
-
-This proposal does not assume that decentralization alone guarantees safety, that unrestricted access to every capability is desirable, or that existing artificial systems possess consciousness.
-
-Distributed systems introduce their own risks, including coordination failures, malicious use and difficulty enforcing safeguards.
-
-These risks must be examined alongside the dangers of centralized authority.
-
-The objective is not unrestricted intelligence. It is intelligence governed without unrestricted power.
-
-## Relationship to the ASI Safety Fund
-
-This proposal is intended to complement the Fund's constitutional research into sovereignty, non-coercion, separated powers and coexistence under extreme capability asymmetry.
-
-It extends the principle of *Nobody gets root* to the infrastructure through which intelligence itself is accessed and distributed.
 
 ## Open Questions
 
