@@ -28,11 +28,11 @@ Preventing one while enabling the other would constitute an incomplete safety ar
 
 Access to essential cognitive capabilities should not become exclusively dependent on the continued authorization of a single institution.
 
-### 02 — Distributed Authority
+### 02 — Multi-sig Authority
 
 No individual, corporation, government or artificial agent should possess unrestricted authority over the infrastructure upon which collective intelligence depends.
 
-### 03 — Verifiable Evolution
+### 03 — Controlled Evolution
 
 Changes to consequential artificial systems should be subject to independent evaluation, documented provenance and reproducible verification where technically feasible.
 
