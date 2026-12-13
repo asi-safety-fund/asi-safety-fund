@@ -15,26 +15,11 @@ As this dependency deepens, control over access to intelligence could become a m
 
 A system may be aligned with its operator while remaining fundamentally misaligned with the autonomy of those who depend upon it.
 
-Safety must therefore account for two distinct concentrations of power:
-
-- Artificial intelligence acquiring disproportionate authority over humanity.
-- Human institutions acquiring disproportionate authority through artificial intelligence.
-
-Preventing one while enabling the other would constitute an incomplete safety architecture.
 
 ## Proposed Principles
-
 ### 01 — Cognitive Independence
-
-Access to essential cognitive capabilities should not become exclusively dependent on the continued authorization of a single institution.
-
 ### 02 — Multi-sig Authority
-
-No individual, corporation, government or artificial agent should possess unrestricted authority over the infrastructure upon which collective intelligence depends.
-
 ### 03 — Controlled Evolution
-
-Changes to consequential artificial systems should be subject to independent evaluation, documented provenance and reproducible verification where technically feasible.
 
 
 ## Initial Research Deliverables
