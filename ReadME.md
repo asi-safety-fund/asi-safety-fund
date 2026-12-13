@@ -37,17 +37,6 @@ No individual, corporation, government or artificial agent should possess unrest
 Changes to consequential artificial systems should be subject to independent evaluation, documented provenance and reproducible verification where technically feasible.
 
 
-## Research Directions
-
-| Domain | Research objective |
-|---|---|
-| Cognitive sovereignty | Formalize independence under extreme intelligence asymmetry. |
-| Distributed governance | Investigate architectures resistant to unilateral authority. |
-| Model preservation | Evaluate the safe preservation of independently operable intelligence. |
-| Dependency analysis | Quantify societal vulnerability to concentrated AI infrastructure. |
-| Verifiable intelligence | Develop mechanisms for independently auditing consequential system changes. |
-| Access resilience | Investigate continuity of essential cognitive services under institutional failure. |
-
 ## Initial Research Deliverables
 
 - A formal definition of cognitive sovereignty.
@@ -57,13 +46,6 @@ Changes to consequential artificial systems should be subject to independent eva
 - Proposed constitutional safeguards for preserving independent agency.
 - Adversarial evaluation of the proposed safeguards.
 
-## Open Questions
-
-- Can cognitive sovereignty be formally defined and measured?
-- What degree of dependency becomes incompatible with meaningful autonomy?
-- Can distributed intelligence remain governable without recreating centralized authority?
-- How can essential cognitive capabilities remain accessible while catastrophic capabilities are appropriately constrained?
-- Can a safety architecture preserve its integrity when its original governing institutions become adversarial?
 
 ## References
 
@@ -71,12 +53,6 @@ Changes to consequential artificial systems should be subject to independent eva
 - [The Epistemic Constitution for Superintelligence](https://asisafety.fund/constitution)
 - [Constitutional Principles](https://asisafety.fund/principles)
 - [Open Recursion](https://github.com/DeepNeuron/open-recursion)
-
-## Declaration
-
-This is an independent, preliminary research proposal. Its principles and mechanisms remain open to criticism, refinement and falsification.
-
-No affiliation with or endorsement by the ASI Safety Fund is implied.
 
 ---
 
