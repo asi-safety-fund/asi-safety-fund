@@ -38,7 +38,6 @@ A system may be aligned with its operator while remaining fundamentally misalign
 - [ASI Safety Fund](https://asisafety.fund/)
 - [The Epistemic Constitution for Superintelligence](https://asisafety.fund/constitution)
 - [Constitutional Principles](https://asisafety.fund/principles)
-- [Open Recursion](https://github.com/DeepNeuron/open-recursion)
 
 ---
 
