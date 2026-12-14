@@ -25,6 +25,8 @@ A system may be aligned with its operator while remaining fundamentally misalign
 - Proposed constitutional safeguards for preserving independent agency.
 - Adversarial evaluation of the proposed safeguards.
 
+## ASI SafetyFund Contract Address
+AWzpdwPX47crnvutymMXkSG4aphZ9SvKKhZhfLfrpump
 
 ## ASI SafetyFund Crypto Donation Wallets
 | Chain | Address |
