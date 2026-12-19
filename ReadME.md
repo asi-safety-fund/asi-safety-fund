@@ -15,7 +15,7 @@
 | Sparse Autoencoders Do Not Find Canonical Units of Analysis | Research Paper |
 
 
-## Languages
+## Specialization
 
 | Domain | Tools & Frameworks |
 |---|---|
