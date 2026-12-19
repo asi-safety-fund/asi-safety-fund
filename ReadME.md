@@ -2,23 +2,9 @@
 
 ### Reverse-engineering machine cognition.
 
-Mechanistic Interpretability · Neural Computation · AI Alignment
-
 ---
 
 ## Research Focus
-
-Understanding the computational mechanisms underlying artificial intelligence through empirical investigation of neural networks.
-
-- Mechanistic interpretability of large language models
-- Neural representations and the linear representation hypothesis
-- Circuit discovery and causal interventions
-- Sparse autoencoders and dictionary learning
-- Native neuron interpretability
-- Automated interpretability and research agents
-- Computational mechanisms across training and scale
-
-## Selected Research
 
 | Publication | Venue |
 |---|---|
@@ -28,15 +14,6 @@ Understanding the computational mechanisms underlying artificial intelligence th
 | Language Models Linearly Represent Sentiment | BlackboxNLP |
 | Sparse Autoencoders Do Not Find Canonical Units of Analysis | Research Paper |
 
-## Research Methodology
-
-- Activation patching and causal attribution
-- Linear probing and representation analysis
-- Sparse dictionary learning
-- Circuit decomposition
-- Neuron sparsification
-- Agent-driven experimentation
-- Empirical evaluation of interpretability methods
 
 ## Languages
 
@@ -49,19 +26,6 @@ Understanding the computational mechanisms underlying artificial intelligence th
 | Distributed Training | ![DDP](https://img.shields.io/badge/DDP-EE4C2C?style=flat-square) ![FSDP](https://img.shields.io/badge/FSDP-EE4C2C?style=flat-square) ![Tensor Parallelism](https://img.shields.io/badge/Tensor_Parallelism-76B900?style=flat-square) |
 | Scientific Computing | ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) |
 
-## Open Source
-
-| Project | Description |
-|---|---|
-| [Probity](https://github.com/curt-tigges/probity) | Toolkit for neural network probing and internal representation analysis |
-| [Vision Transformer](https://github.com/curt-tigges/vit) | Lightweight implementation of the original Vision Transformer architecture |
-| [Neuronpedia](https://www.neuronpedia.org/) | Open infrastructure for exploring and understanding neural network internals |
-
-## Broader Interests
-
-Artificial consciousness, philosophy of mind, emerging technologies and the long-term trajectory of intelligent systems.
-
----
 
 **From learned representations to causal understanding.**
 
