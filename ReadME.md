@@ -38,7 +38,7 @@ Understanding the computational mechanisms underlying artificial intelligence th
 - Agent-driven experimentation
 - Empirical evaluation of interpretability methods
 
-## :tools: Languages
+## Languages
 
 | Domain | Tools & Frameworks |
 |---|---|
